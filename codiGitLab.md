@@ -1,0 +1,3 @@
+# GitLab (versió main)
+
+Descripció diferent perquè provoqui conflicte...
