@@ -1,0 +1,3 @@
+# GitLab
+
+GitLab és una plataforma DevOps que permet gestionar repositoris, CI/CD...
